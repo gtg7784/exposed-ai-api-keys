@@ -11,8 +11,8 @@
 
 ## 📊 Latest Scan Results
 
-**Last Updated**: 2026-12-02 09:03:57 UTC
-**API Requests Made**: 0
+**Last Updated**: 2026-12-03 11:23:09 UTC
+**API Requests Made**: 10
 **Total Unique Findings**: 589
 
 ### Summary Statistics
