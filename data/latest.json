@@ -1,7 +1,7 @@
 {
-  "scan_timestamp": "2026-12-21T05:53:08.769139+00:00",
+  "scan_timestamp": "2026-12-21T13:57:34.441269+00:00",
   "total_findings": 589,
-  "requests_made": 10,
+  "requests_made": 0,
   "findings": [
     {
       "repository": "NemroNeno/LinkedIn_messaging_agent",
